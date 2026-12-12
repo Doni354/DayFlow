@@ -1,0 +1,17 @@
+node_modules
+.next
+.next-build
+out
+build
+coverage
+.git
+.env
+.env.*
+!.env.example
+*-firebase-adminsdk-*.json
+service-account*.json
+*.pem
+*.log
+docs
+.DS_Store
+
